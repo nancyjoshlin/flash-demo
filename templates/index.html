@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DevOps Workshop</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚀 DevOps Workshop Demo</h1>
+
+    <p>Flask + Git + Jenkins + Docker + Kubernetes + Monitoring</p>
+
+    <div class="card">
+        <h2>Available Endpoints</h2>
+
+        <ul>
+            <li>
+                <a href="/health">Health Check</a>
+            </li>
+
+            <li>
+                <a href="/user/1">Valid User</a>
+            </li>
+
+            <li>
+                <a href="/user/10">Invalid User</a>
+            </li>
+
+            <li>
+                <a href="/metrics">Metrics</a>
+            </li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
